@@ -1,1 +1,3 @@
-Welcome to the SRB2-Android wiki!
+## Build guides
+
+[[Building with Gradle (Windows)|Building with Gradle (Windows)]]
