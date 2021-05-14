@@ -1,6 +1,3 @@
-Building with Gradle (Windows)
-==============================================
-
 For compilation, three things are required:
 
 *   The Java Development Kit (JDK)
