@@ -86,5 +86,3 @@ For any subsequent commands, you can use `gradle` instead of `gradlew`. For exam
 ---------------------------------------------------------
 
 The game's assets (like `srb2.pk3`) can be packaged with your APKs. They must be placed inside the `app\src\main\assets` folder in the repository. Read the `README` file inside that folder for more detailed information.
-
-Alternatively, read it [here](https://github.com/Lactozilla/SRB2-Android/blob/android-port/android/app/src/main/assets/README).
