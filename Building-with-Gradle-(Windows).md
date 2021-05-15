@@ -64,25 +64,25 @@ All SDK package licenses accepted
 
 Clone this ([Lactozilla/SRB2-Android](https://github.com/Lactozilla/SRB2-Android.git)) repository and checkout into the `android-port` branch.
 
-### 3.1 Building the application
+### 3.1 Building the app
 
 Navigate to the `android` folder of the repository, and open a Command Prompt window. Run `gradlew build`. The Gradle wrapper will download Gradle into your machine, and build the project.
 
-If everything went well, you'll find APKs for two build flavors: `gameFull`, and `gameNoAssets`. `gameFull` is the build flavor that includes the assets required by the game to run (see [section 4](#4-including-the-games-assets-in-your-builds-optional).) `gameNoAssets` removes all of those assets before building. If you did not include the game's files in the `app\src\main\assets` folder, the resulting builds will be identical.
+If everything went well, you'll find APKs for two build flavors: `gameFull`, and `gameNoAssets`. `gameFull` is the build flavor that includes the assets required by the game to run (see [section 4](#4-including-the-games-assets-in-your-builds-optional).) `gameNoAssets` removes all of those assets before building. If you did not include the game's files in the `android/app/src/main/assets` folder, the resulting builds will be identical.
 
-For `gameFull`, you'll find a debug APK in `app\build\outputs\apk\gameFull\debug\srb2-android-<version>-gameFull-debug.apk`, where `<version>` is the SRB2 version which this APK has been built with. For v2.2.9, it will be `v229`. You will also find a release (albeit unsigned) APK in `app\build\outputs\apk\gameFull\debug\srb2-android-<version>-gameFull-release-unsigned.apk`.
+For `gameFull`, you'll find a debug APK in `android/app/build/outputs/apk/gameFull/debug/srb2-android-<version>-gameFull-debug.apk`, where `<version>` is the SRB2 version which this APK has been built with. For v2.2.9, it will be `v229`. You will also find a release (albeit unsigned) APK in `android/app/build/outputs/apk/gameFull/debug/srb2-android-<version>-gameFull-release-unsigned.apk`.
 
-For `gameNoAssets`, you'll find a debug APK in `app\build\outputs\apk\gameNoAssets\debug\srb2-android-<version>-gameNoAssets-debug.apk`, and an unsigned release APK in `app\build\outputs\apk\gameNoAssets\debug\srb2-android-<version>-gameNoAssets-release-unsigned.apk`.
+For `gameNoAssets`, you'll find a debug APK in `android/app/build/outputs/apk/gameNoAssets/debug/srb2-android-<version>-gameNoAssets-debug.apk`, and an unsigned release APK in `android/app/build/outputs/apk/gameNoAssets/debug/srb2-android-<version>-gameNoAssets-release-unsigned.apk`.
 
 If you want to build only a specific flavor, run `gradlew assemble<Flavor>`, where `<Flavor>` is the build flavor you want to assemble. The first character of the build flavor has to be uppercase. Note the lack of any spaces between `assemble` and `<Flavor>`. For example, to build only the `gameFull` flavor, run `gradlew assembleGameFull`. To see all of the build tasks, run `gradlew tasks`.
 
-### 3.2 Building the application, without the Gradle wrapper
+### 3.2 Building the app, without the Gradle wrapper
 
 If you don't want to use the `gradlew` Gradle wrapper, you are able to [install Gradle manually](https://gradle.org/install/#manually). You will need to add your Gradle install to your `PATH` variable.
 
-For any subsequent commands, you can use `gradle` instead of `gradlew`. For example, in [section 3.1](#31-building-the-application), instead of running `gradlew build`, run `gradle build`.
+For any subsequent commands, you can use `gradle` instead of `gradlew`. For example, in [section 3.1](#31-building-the-app), instead of running `gradlew build`, run `gradle build`.
 
 4\. Including the game's assets in your builds (optional)
 ---------------------------------------------------------
 
-The game's assets (like `srb2.pk3`) can be packaged with your APKs. They must be placed inside the `app\src\main\assets` folder in the repository. Read the `README` file inside that folder for more detailed information.
+The game's assets (like `srb2.pk3`) can be packaged with your APKs. They must be placed inside the `android/app/src/main/assets` folder in the source. Read the `README` file inside that folder for more detailed information.
